@@ -1,0 +1,11 @@
+requests
+beautifulsoup4
+python-dotenv
+ipython
+openai
+
+gradio
+trafilatura
+tiktoken
+selenium webdriver-manager
+pymupdf
